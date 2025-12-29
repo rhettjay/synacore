@@ -1,8 +1,9 @@
-# Synacor Challenge
+# VM Challenge
 
-This repository holds my copy of the architecture specification and challenge
-binary from the Synacor Challenge as presented at OSCON 2012.  It is preserved
-for historical and educational purposes.  
+This is my attempt at [Eric Wastl's](wastl.it) [synacor challenge \(no longer hosted\)](https://challenge.synacore.com). I cloned the arch spec and challenge.bin from [Aneurysm9's GitHub Repo: vm_challenge](https://github.com/Aneurysm9/vm_challenge).
+
+
+From [Aneurysm9](https://github.com/Aneurysm9):
 
 ## Codes
 
